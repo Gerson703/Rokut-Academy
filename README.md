@@ -12,7 +12,7 @@ Nosso primeiro site com objetivo de ensinar pequenos entusiasta na programação
 
 Neste site vamos dividir tudo em modulos e no fim poderá tirar um certificado profissional cujo os conhecimentos adquiriste neste site.
 
-## Modulo P1
+## Modulo P1 "Algoritmos, Logicas de programacao"
 
 Está dividida em partes:
 
@@ -32,7 +32,7 @@ Está dividida em partes:
 6. [Caderno de atividades](null)
 7. [Escolha da linguagem ou da area](null)
 
-## Modulo P2
+## Modulo P2 "Introducao a programacao"
 
 1. [Variaveis e tipos de dados primitivos](null)
 2. [Estruturas de controle de fluxo](null)
@@ -49,6 +49,11 @@ Está dividida em partes:
     - [Encapsulamentos](null)
     - [Herança](null)
 
-## Modulo P3
-## Modulo P4
+## Modulo P3 "Banco de dados & consumo de API´s"
+
+- [Banco de dados: **SQL/PostgreSQL**](null)
+- [CRUD: *Create, Read, Update, Delete*](null)
+- [Git e Github](null)
+- [Consumo de API´s: HTTP](null)
+
 ## PF(Prova final)

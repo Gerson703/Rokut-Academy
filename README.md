@@ -14,8 +14,6 @@ Neste site vamos dividir tudo em modulos e no fim poderá tirar um certificado p
 
 ## Modulo P1 "Algoritmos, Logicas de programacao"
 
-Está dividida em partes:
-
 1. [Pensamentos computacionais](null)
     - [Decomposicao](null)
     - [reconhecimento de padroes](null)

@@ -48,7 +48,7 @@ Está dividida em partes:
     - [Metodos](null)
     - [Encapsulamentos](null)
     - [Herança](null)
-7. Git e Github](null)
+7. [Git e Github](null)
 
 ## Modulo P3 "Banco de dados & consumo de API´s"
 

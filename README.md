@@ -8,18 +8,13 @@ Aprenda programação e garante um futuro próximo!
 
 Nosso primeiro site com objetivo de ensinar pequenos entusiasta na programação as linguagens e areas devidas a se aplicar.
 
-## Apresentação dos modulos
+## Modelos de aprendizados
 
-Neste site vamos dividir tudo em modulos e no fim poderá tirar um certificado profissional cujo os conhecimentos adquiriste neste site.
+Para se tornar um desenvoldedor/programador é preciso saber e entender a relação da linguagem com o computador, para isso devemos entender primeiro como que funciona a comunicação entre o computador para que possamos aprofundar em uma linguagem de programação.
 
-## Modulo P1 "Algoritmos, Logicas de programacao"
+O nosso **modelo** está divida em 4 modulos sendo:
 
-## Modulo P2 "Introducao a programacao"
-
-## Modulo P3 "Banco de dados & consumo de API´s"
-
-- [Banco de dados: **SQL/PostgreSQL**](null)
-- [CRUD: *Create, Read, Update, Delete*](null)
-- [Consumo de API´s: HTTP](null)
-
-## PF(Prova final)
+- [Modulo P1: Algoritmos, Pseudocódigo e logica de programação]()
+- [Modulo P2: Introdução a programação]()
+- [Modulo P3: Banco de dados & consumo de API´s]()
+- [Modulo PF/Final: Conclusão e certificação de programação Basica/ avançada]()

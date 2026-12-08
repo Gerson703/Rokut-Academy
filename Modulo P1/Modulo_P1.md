@@ -1,4 +1,4 @@
-# Modulo P1
+# Modulo P1: Algoritmos, Pseudocódigo e logica de programação
 
 Índice
 

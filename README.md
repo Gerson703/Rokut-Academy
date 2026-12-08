@@ -1,4 +1,4 @@
-# Rokut Academy
+## Rokut Academy
 
 Aprenda programação e garante um futuro próximo!
 
@@ -48,12 +48,12 @@ Está dividida em partes:
     - [Metodos](null)
     - [Encapsulamentos](null)
     - [Herança](null)
+7. Git e Github](null)
 
 ## Modulo P3 "Banco de dados & consumo de API´s"
 
 - [Banco de dados: **SQL/PostgreSQL**](null)
 - [CRUD: *Create, Read, Update, Delete*](null)
-- [Git e Github](null)
 - [Consumo de API´s: HTTP](null)
 
 ## PF(Prova final)

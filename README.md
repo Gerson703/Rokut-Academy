@@ -14,39 +14,7 @@ Neste site vamos dividir tudo em modulos e no fim poderá tirar um certificado p
 
 ## Modulo P1 "Algoritmos, Logicas de programacao"
 
-1. [Pensamentos computacionais](null)
-    - [Decomposicao](null)
-    - [reconhecimento de padroes](null)
-    - [abstracao](null)
-
-2. [Algoritmos e pseudocódigo](null)
-3. [Logica de programação (Portugol, VisualG)](null)
-4. [Estruturas de dados fundamentais](null)
-    - [Variaveis e costantes](null)
-    - [Tipos de dados](null)
-5. [Lógica de controle](null)
-    - [Estruturas condicionais](null)
-    - [Estrutura de repeticao](null)
-6. [Caderno de atividades](null)
-7. [Escolha da linguagem ou da area](null)
-
 ## Modulo P2 "Introducao a programacao"
-
-1. [Variaveis e tipos de dados primitivos](null)
-2. [Estruturas de controle de fluxo](null)
-    - [Condicionais](null)
-    - [Repeticao](null)
-3. [Colecoes/ Estruturas de dados compostas](null)
-    - [Arrays/Listas](null)
-    - [Dicionario/Mapas/Objetos](null)
-4. [Funções e modularizacao](null)
-5. [Tratamentos de excecoes](null)
-6. [Programacao orientada a objetos](null)
-    - [Atributos](null)
-    - [Metodos](null)
-    - [Encapsulamentos](null)
-    - [Herança](null)
-7. [Git e Github](null)
 
 ## Modulo P3 "Banco de dados & consumo de API´s"
 

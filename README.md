@@ -14,10 +14,10 @@ Para se tornar um desenvoldedor/programador é preciso saber e entender a relaç
 
 O nosso **modelo** está divida em 4 modulos sendo:
 
-- [Modulo P1: Algoritmos, Pseudocódigo e logica de programação]()
-- [Modulo P2: Introdução a programação]()
-- [Modulo P3: Banco de dados & consumo de API´s]()
-- [Modulo PF/Final: Conclusão e certificação de programação Basica/ avançada]()
+- [Modulo P1: Algoritmos, Pseudocódigo e logica de programação](/Modulo_P1/Modulo_P1.md)
+- [Modulo P2: Introdução a programação](Modulo_P2/Modulo_P2.md)
+- [Modulo P3: Banco de dados & consumo de API´s](Modulo_P3/Modulo_P3.md)
+- [Modulo PF/Final: Conclusão e certificação de programação Basica/ avançada](/Modulo_PF/Modulo_PF.md)
 
 | [Avançar](/Modulo_P1/Modulo_P1.md) |
 | :--: |
